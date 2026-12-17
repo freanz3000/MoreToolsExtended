@@ -108,6 +108,13 @@ public class MoreTools implements ModInitializer {
 					entries.accept(Items.GOLDEN_VEIN_EXCAVATOR);
 					entries.accept(Items.DIAMOND_VEIN_EXCAVATOR);
 					entries.accept(Items.NETHERITE_VEIN_EXCAVATOR);
+					entries.accept(Items.WOODEN_VEIN_HOE);
+					entries.accept(Items.STONE_VEIN_HOE);
+					entries.accept(Items.COPPER_VEIN_HOE);
+					entries.accept(Items.IRON_VEIN_HOE);
+					entries.accept(Items.GOLDEN_VEIN_HOE);
+					entries.accept(Items.DIAMOND_VEIN_HOE);
+					entries.accept(Items.NETHERITE_VEIN_HOE);
 				}).build());
 
 		// Client compatibility stuff
@@ -177,6 +184,13 @@ public class MoreTools implements ModInitializer {
 		public static final Item GOLDEN_VEIN_EXCAVATOR = new VeinExcavatorToolItem(net.minecraft.world.item.Items.GOLDEN_SHOVEL, ToolMaterial.GOLD, 6);
 		public static final Item DIAMOND_VEIN_EXCAVATOR = new VeinExcavatorToolItem(net.minecraft.world.item.Items.DIAMOND_SHOVEL, ToolMaterial.DIAMOND, 6);
 		public static final Item NETHERITE_VEIN_EXCAVATOR = new VeinExcavatorToolItem(net.minecraft.world.item.Items.NETHERITE_SHOVEL, ToolMaterial.NETHERITE, 7);
+		public static final Item WOODEN_VEIN_HOE = new VeinHoeToolItem(net.minecraft.world.item.Items.WOODEN_HOE, ToolMaterial.WOOD);
+		public static final Item STONE_VEIN_HOE = new VeinHoeToolItem(net.minecraft.world.item.Items.STONE_HOE, ToolMaterial.STONE, 4);
+		public static final Item COPPER_VEIN_HOE = new VeinHoeToolItem(net.minecraft.world.item.Items.COPPER_HOE, ToolMaterial.COPPER, 4);
+		public static final Item IRON_VEIN_HOE = new VeinHoeToolItem(net.minecraft.world.item.Items.IRON_HOE, ToolMaterial.IRON, 5);
+		public static final Item GOLDEN_VEIN_HOE = new VeinHoeToolItem(net.minecraft.world.item.Items.GOLDEN_HOE, ToolMaterial.GOLD, 6);
+		public static final Item DIAMOND_VEIN_HOE = new VeinHoeToolItem(net.minecraft.world.item.Items.DIAMOND_HOE, ToolMaterial.DIAMOND, 6);
+		public static final Item NETHERITE_VEIN_HOE = new VeinHoeToolItem(net.minecraft.world.item.Items.NETHERITE_HOE, ToolMaterial.NETHERITE, 7);
 	}
 
 	public static class BlockTags {
@@ -184,6 +198,7 @@ public class MoreTools implements ModInitializer {
 		public static final TagKey<Block> SAW_APPLICABLE = TagKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MoreTools.MOD_ID, "saw_applicable"));
 		public static final TagKey<Block> VEIN_HAMMER_APPLICABLE = TagKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MoreTools.MOD_ID, "vein_hammer_applicable"));
 		public static final TagKey<Block> VEIN_EXCAVATOR_APPLICABLE = TagKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MoreTools.MOD_ID, "vein_excavator_applicable"));
+		public static final TagKey<Block> VEIN_HOE_APPLICABLE = TagKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MoreTools.MOD_ID, "vein_hoe_applicable"));
 	}
 
 	public static class Payloads {

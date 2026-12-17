@@ -31,6 +31,14 @@
   "item.moretools.diamond_vein_excavator": "Diamantvenenschaufel",
   "item.moretools.netherite_vein_excavator": "Netheritvenenschaufel",
 
+  "item.moretools.wooden_vein_hoe": "Holzvenenhacke",
+  "item.moretools.stone_vein_hoe": "Steinvenenhacke",
+  "item.moretools.copper_vein_hoe": "Kupfervenenhacke",
+  "item.moretools.iron_vein_hoe": "Eisenvenenhacke",
+  "item.moretools.golden_vein_hoe": "Goldvenenhacke",
+  "item.moretools.diamond_vein_hoe": "Diamantvenenhacke",
+  "item.moretools.netherite_vein_hoe": "Netheritvenenhacke",
+
   "item.moretools.wooden_saw": "Holzsäge",
   "item.moretools.stone_saw": "Steinsäge",
   "item.moretools.copper_saw": "Kupfersäge",
@@ -42,6 +50,7 @@
   "item.moretools.hammer.tooltip": "Zerstört Blöcke in einem 3x3 Radius.",
   "item.moretools.vein_hammer.tooltip": "Zerstört ganze Erzvenen auf einmal.",
   "item.moretools.vein_excavator.tooltip": "Zerstört einige schaufelbare Ansammlungen von Blöcken auf einmal.",
+  "item.moretools.vein_hoe.tooltip": "Zerstört einige zerhackbare Ansammlungen von Blöcken auf einmal.",
   "item.moretools.excavator.tooltip": "Zerstört Blöcke in einem 3x3 Radius.",
   "item.moretools.saw.tooltip":  "Fällt die meisten Bäume in einem Schlag.",
   "item.moretools.saw.tooltip.2": "Vorsicht in hölzernen Strukturen!",
@@ -49,6 +58,7 @@
   "tag.item.moretools.hammers": "Moretools Hämmer",
   "tag.item.moretools.vein_hammers": "Moretools Venenhämmer",
   "tag.item.moretools.vein_excavators": "Moretools Venenschaufeln",
+  "tag.item.moretools.vein_hoes": "Moretools Venenhacken",
   "tag.item.moretools.excavators": "Moretools Großschaufeln",
   "tag.item.moretools.saws": "Moretools Sägen",
 

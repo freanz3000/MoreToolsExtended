@@ -62,6 +62,14 @@ public class ConfigManager {
         this.put("golden_vein_excavator", ToolConfigEntry.createDefaultWithRange(6));
         this.put("diamond_vein_excavator", ToolConfigEntry.createDefaultWithRange(6));
         this.put("netherite_vein_excavator", ToolConfigEntry.createDefaultWithRange(7));
+
+        this.put("wooden_vein_hoe", ToolConfigEntry.createDefaultWithRange(3));
+        this.put("stone_vein_hoe", ToolConfigEntry.createDefaultWithRange(4));
+        this.put("copper_vein_hoe", ToolConfigEntry.createDefaultWithRange(4));
+        this.put("iron_vein_hoe", ToolConfigEntry.createDefaultWithRange(5));
+        this.put("golden_vein_hoe", ToolConfigEntry.createDefaultWithRange(6));
+        this.put("diamond_vein_hoe", ToolConfigEntry.createDefaultWithRange(6));
+        this.put("netherite_vein_hoe", ToolConfigEntry.createDefaultWithRange(7));
     }};
 
     public static void init() {

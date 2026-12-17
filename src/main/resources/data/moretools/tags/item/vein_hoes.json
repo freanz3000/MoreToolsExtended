@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "moretools:wooden_vein_hoe",
+    "moretools:stone_vein_hoe",
+    "moretools:copper_vein_hoe",
+    "moretools:iron_vein_hoe",
+    "moretools:golden_vein_hoe",
+    "moretools:diamond_vein_hoe",
+    "moretools:netherite_vein_hoe"
+  ]
+}

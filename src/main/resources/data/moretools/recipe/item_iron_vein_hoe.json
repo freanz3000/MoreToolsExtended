@@ -1,0 +1,17 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "###",
+        "M/M",
+        " / "
+    ],
+    "key": {
+        "#": "minecraft:iron_hoe",
+        "M": "minecraft:iron_ingot",
+        "/": "minecraft:stick"
+    },
+    "result": {
+        "id": "moretools:iron_vein_hoe",
+        "count": 1
+    }
+}

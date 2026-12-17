@@ -1,0 +1,17 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "###",
+        "M/M",
+        " / "
+    ],
+    "key": {
+        "#": "minecraft:copper_hoe",
+        "M": "minecraft:copper_ingot",
+        "/": "minecraft:stick"
+    },
+    "result": {
+        "id": "moretools:copper_vein_hoe",
+        "count": 1
+    }
+}
